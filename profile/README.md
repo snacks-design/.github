@@ -11,10 +11,10 @@ Small by design, senior by default. Strategy, UX research, design, and engineeri
 We're an AI-native product design studio. We didn't bolt AI onto an old agency process; we rebuilt how we work around it. AI-assisted research, rapid prototyping, and coding agents get working software to real users sooner. We design AI products and generative AI features for clients, too. Senior people direct every decision, test the results, and own what ships.
 
 ### Proof
-- **Snacks Trivia**: our own daily game, shipped to iOS, Android, and web by one designer in 7 weeks.
 - **YouFibre**: iOS, Android, customer web, and internal support tools on one design system for a 10Gbps UK fiber network, shaped by research with 100+ customers.
 - **AAR Concourse**: aircraft maintenance software running across 2M+ sq. ft. of hangar operations.
-- **Enterprise generative AI**: an AI product in the hands of a national brand's 250 sales reps.
+- **Enterprise generative AI** (client name confidential): an AI product in the hands of a national brand's 250 sales reps.
+- **Snacks Trivia**: our own daily game, shipped to iOS, Android, and web by one designer in 7 weeks.
 
 ### How we work
 We embed in your Slack and standups, joining your existing product team or bringing a dedicated pod around a new launch or redesign. We stay small on purpose, so we take on a few partners at a time.
