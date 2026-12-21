@@ -1,6 +1,6 @@
 # Big ideas. Little egos. Shipped products.
 
-SNACKS designs and builds digital products for teams launching something new or making an existing product work better.
+SNACKS designs and builds digital products from Brooklyn and Chicago for teams launching something new or making an existing product work better.
 
 A first release. A customer experience that's fallen behind. An internal tool people dread using every day. We help you find what needs to change, test it with real users, and ship it across web, iOS, and Android.
 
